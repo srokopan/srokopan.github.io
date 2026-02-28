@@ -1,45 +1,110 @@
-<!DOCTYPE HTML>
-<!--
-	Aerial by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Spyros Rokopanos - GitHub Page</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
-		<div id="wrapper">
-			<div id="bg"></div>
-			<div id="overlay"></div>
-			<div id="main">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spyros Rokopanos | Software Engineer</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* CSS Variables for easy color changes */
+        :root {
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+        }
 
-				<!-- Header -->
-					<header id="header">
-						<h1>Spyros Rokopanos</h1>
-						<p>Software Engineer &nbsp;&bull;&nbsp; Netcompany - Intrasoft</p>
-						<nav>
-							<ul>
-								<li><a href="https://github.com/srokopan" class="icon brands fa-github"><span class="label">Github</span></a></li>
-							</ul>
-						</nav>
-					</header>
+        /* Reset and Base Styles */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(-45deg, #0f172a, #1e293b, #0f172a, #020617);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-main);
+            overflow: hidden;
+        }
 
-				<!-- Footer -->
-					<footer id="footer">
-						
-					</footer>
+        /* Smooth Background Animation */
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
 
-			</div>
-		</div>
-		<script>
-			window.onload = function() { document.body.classList.remove('is-preload'); }
-			window.ontouchmove = function() { return false; }
-			window.onorientationchange = function() { document.body.scrollTop = 0; }
-		</script>
-	</body>
+        /* Content Container with Entrance Animation */
+        .container {
+            text-align: center;
+            z-index: 10;
+            animation: fadeIn 1.2s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+            padding: 2rem;
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Typography */
+        h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 600;
+            margin: 0 0 0.5rem 0;
+            letter-spacing: -1px;
+        }
+
+        p {
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            font-weight: 300;
+            color: var(--text-muted);
+            margin: 0 0 2rem 0;
+        }
+
+        .accent {
+            color: var(--accent);
+            font-weight: 400;
+        }
+
+        /* Social Icons */
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+        }
+
+        .social-links a {
+            color: var(--text-muted);
+            font-size: 2rem;
+            text-decoration: none;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: var(--text-main);
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Spyros Rokopanos</h1>
+        <p>Software Engineer <span class="accent">@</span> Netcompany - Intrasoft</p>
+        
+        <div class="social-links">
+            <a href="https://github.com/srokopan" target="_blank" aria-label="GitHub" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            </div>
+    </div>
+</body>
 </html>
