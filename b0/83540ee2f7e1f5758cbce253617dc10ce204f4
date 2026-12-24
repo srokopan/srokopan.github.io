@@ -1,0 +1,19 @@
+index.html
+  s_61ba95ddabc25a::t_eec1932213545c 1-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b083540ee2f7e1f5758cbce253617dc10ce204f4",
+  "prompts": {},
+  "sessions": {
+    "s_61ba95ddabc25a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6c438afb-9a42-4af3-ad87-9980e24c156a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "srokopanos <spyridon.rokopanos@netcompany-intrasoft.com>"
+    }
+  }
+}
