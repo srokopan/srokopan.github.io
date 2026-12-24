@@ -1,110 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Spyros Rokopanos | Software Engineer</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <style>
-        /* CSS Variables for easy color changes */
-        :root {
-            --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-            --accent: #38bdf8;
-        }
-
-        /* Reset and Base Styles */
-        body, html {
-            margin: 0;
-            padding: 0;
-            height: 100%;
-            font-family: 'Inter', sans-serif;
-            background: linear-gradient(-45deg, #0f172a, #1e293b, #0f172a, #020617);
-            background-size: 400% 400%;
-            animation: gradientBG 15s ease infinite;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--text-main);
-            overflow: hidden;
-        }
-
-        /* Smooth Background Animation */
-        @keyframes gradientBG {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
-        }
-
-        /* Content Container with Entrance Animation */
-        .container {
-            text-align: center;
-            z-index: 10;
-            animation: fadeIn 1.2s ease-out forwards;
-            opacity: 0;
-            transform: translateY(20px);
-            padding: 2rem;
-        }
-
-        @keyframes fadeIn {
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* Typography */
-        h1 {
-            font-size: clamp(2.5rem, 5vw, 4rem);
-            font-weight: 600;
-            margin: 0 0 0.5rem 0;
-            letter-spacing: -1px;
-        }
-
-        p {
-            font-size: clamp(1rem, 2vw, 1.25rem);
-            font-weight: 300;
-            color: var(--text-muted);
-            margin: 0 0 2rem 0;
-        }
-
-        .accent {
-            color: var(--accent);
-            font-weight: 400;
-        }
-
-        /* Social Icons */
-        .social-links {
-            display: flex;
-            justify-content: center;
-            gap: 1.5rem;
-        }
-
-        .social-links a {
-            color: var(--text-muted);
-            font-size: 2rem;
-            text-decoration: none;
-            transition: color 0.3s ease, transform 0.3s ease;
-        }
-
-        .social-links a:hover {
-            color: var(--text-main);
-            transform: translateY(-4px);
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spyros Rokopanos | Software Engineer</title>
+<meta name="description" content="Spyros Rokopanos, Software Engineer at Netcompany.">
+<meta name="theme-color" content="#0b0a1a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><linearGradient id='g' x2='1' y2='1'><stop stop-color='%23ffc145'/><stop offset='.5' stop-color='%23ff4f8b'/><stop offset='1' stop-color='%2329d3e8'/></linearGradient><circle cx='16' cy='16' r='11' fill='none' stroke='url(%23g)' stroke-width='6'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html { background: #0b0a1a; color-scheme: dark; }
+  body {
+    min-height: 100vh; min-height: 100svh;
+    display: grid; place-items: center; text-align: center;
+    color: #fff; font: 300 clamp(.95rem, 2.7vmin, 1.4rem)/1.4 Outfit, system-ui, sans-serif;
+  }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; }
+  h1 { font-size: clamp(2.2rem, 10.5vmin, 6.5rem); font-weight: 500; line-height: 1; letter-spacing: -.03em; }
+  p { margin: 1.1em 0 .9em; color: #c9c6e0; }
+  a {
+    display: inline-flex; align-items: center; gap: .5em; padding: .35em .2em;
+    color: #fff; text-decoration: none;
+    background: linear-gradient(90deg, #ffc145, #ff4f8b, #29d3e8) 0 100% / 100% 2px no-repeat;
+    transition: background-size .3s;
+  }
+  a:hover { background-size: 45% 2px; }
+  a:focus-visible { outline: 2px solid #ffc145; outline-offset: 5px; border-radius: 3px; }
+  svg { width: 1.15em; height: 1.15em; fill: currentColor; }
+</style>
 </head>
 <body>
-    <div class="container">
-        <h1>Spyros Rokopanos</h1>
-        <p>Software Engineer <span class="accent">@</span> Netcompany</p>
-        
-        <div class="social-links">
-            <a href="https://github.com/srokopan" target="_blank" aria-label="GitHub" title="GitHub">
-                <i class="fab fa-github"></i>
-            </a>
-            </div>
-    </div>
+<main>
+  <h1>Spyros<br>Rokopanos</h1>
+  <p>Software Engineer at Netcompany</p>
+  <a href="https://github.com/srokopan">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+    srokopan
+  </a>
+</main>
+<canvas aria-hidden="true"></canvas>
+<script>
+  // A ring of fine coloured threads, slowly twisting around the name.
+  const canvas = document.querySelector('canvas'), ctx = canvas.getContext('2d');
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const colors = ['#ffc145', '#ff7a3d', '#ff4f8b', '#b65cff', '#4d7dff', '#29d3e8', '#3ff0a8', '#ffc145'];
+  const threads = 44, steps = 200, TAU = Math.PI * 2;
+  let w, h, frame;
+
+  function draw(ms) {
+    const t = ms / 4000, R = Math.min(w, h) * .405;
+    ctx.clearRect(0, 0, w, h);
+    ctx.globalCompositeOperation = 'lighter';
+    const paint = ctx.createConicGradient(t * .5, w / 2, h / 2);
+    colors.forEach((c, i) => paint.addColorStop(i / (colors.length - 1), c));
+    ctx.strokeStyle = paint;
+    for (let i = 0; i < threads; i++) {
+      const d = i / (threads - 1);
+      ctx.globalAlpha = .22 + .5 * Math.sin(d * Math.PI);
+      ctx.beginPath();
+      for (let s = 0; s < steps; s++) {
+        const a = s / steps * TAU;
+        const r = R * (1 + .07 * Math.sin(a * 3 + t + d * 2.6) + .045 * Math.sin(a * 5 - t * 1.4 + d * 4)
+                         + .05 * (d - .5) * Math.sin(a * 2 - t));
+        ctx.lineTo(w / 2 + r * Math.cos(a), h / 2 + r * Math.sin(a));
+      }
+      ctx.closePath();
+      ctx.stroke();
+    }
+    if (!still.matches) frame = requestAnimationFrame(draw);
+  }
+  function start() {
+    cancelAnimationFrame(frame);
+    const r = Math.min(devicePixelRatio || 1, 2);
+    w = canvas.clientWidth; h = canvas.clientHeight;
+    canvas.width = w * r; canvas.height = h * r;
+    ctx.setTransform(r, 0, 0, r, 0, 0);
+    draw(performance.now());
+  }
+  addEventListener('resize', start);
+  still.addEventListener('change', start);
+  start();
+</script>
 </body>
 </html>
