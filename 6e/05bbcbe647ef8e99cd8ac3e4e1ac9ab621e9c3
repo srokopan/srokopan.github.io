@@ -1,0 +1,19 @@
+index.html
+  s_61ba95ddabc25a::t_c341aaf3619112 13-18,20,26-30,36-43,50-55,58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6e05bbcbe647ef8e99cd8ac3e4e1ac9ab621e9c3",
+  "prompts": {},
+  "sessions": {
+    "s_61ba95ddabc25a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6c438afb-9a42-4af3-ad87-9980e24c156a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "srokopanos <spyridon.rokopanos@netcompany-intrasoft.com>"
+    }
+  }
+}
