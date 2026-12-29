@@ -10,36 +10,52 @@
   <style>
     body { margin: 0; background: #0b0a1a; color: #e6e4f2; font: 17px/1.6 system-ui, sans-serif; }
     main { max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; }
-    .banner { display: block; width: 100%; height: auto; }
+    .banner { position: relative; overflow: hidden; border-radius: 18px; padding: 48px 16px 70px;
+      background: radial-gradient(120% 140% at 12% 0%, #a57469 0%, transparent 60%), linear-gradient(115deg, #8a5a58, #a04b5b 50%, #5d3350); }
+    .banner svg { position: absolute; left: 0; bottom: -1px; width: 100%; height: 52px; fill: #0b0a1a; }
+    .name { margin: 0; color: #fff; font-size: clamp(2rem, 8.5vw, 3.6rem); font-weight: 800; line-height: 1.05; letter-spacing: -.025em;
+      text-shadow: 0 2px 18px #0b0a1a59; }
+    .name span { display: inline-block; }
     header { text-align: center; }
-    h1 { font-size: 1.5rem; margin: 16px 0 4px; }
+    .hello { font-size: 1.5rem; font-weight: 700; margin: 12px 0 4px; }
     h2 { margin-top: 40px; border-bottom: 1px solid #2c2a45; padding-bottom: 8px; }
     h3 { font-size: 1rem; margin: 24px 0 8px; }
     a { color: #9db4ff; }
     .badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
     header .badges { justify-content: center; margin-top: 12px; }
+    .about { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+    .about li { display: flex; align-items: center; gap: 14px; }
+    .about svg { box-sizing: content-box; flex: none; width: 22px; height: 22px; padding: 9px; border-radius: 12px;
+      background: linear-gradient(135deg, #a5746959, #82495c59); box-shadow: inset 0 0 0 1px #a574694d;
+      fill: none; stroke: #f0c3b6; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
   </style>
 </head>
 <body>
   <main>
     <header>
-      <img class="banner" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:a57469,50:a04b5b,100:82495c&amp;height=180&amp;section=header&amp;text=Spyros%20Rokopanos&amp;fontSize=42&amp;fontAlignY=35" alt="Spyros Rokopanos">
-      <h1>Hi there 👋 I'm Spyros</h1>
+      <div class="banner">
+        <h1 class="name"><span>Spyros</span> <span>Rokopanos</span></h1>
+        <svg viewBox="0 0 720 52" preserveAspectRatio="none" aria-hidden="true">
+          <path opacity=".3" d="M0 20C120 0 220 40 360 30S600 0 720 18V52H0Z"/>
+          <path d="M0 36C130 18 240 52 390 46S610 26 720 34V52H0Z"/>
+        </svg>
+      </div>
+      <p class="hello">Hi there 👋 I'm Spyros</p>
       <div><strong>Software Engineer</strong> · 📍 Athens, Greece</div>
       <p class="badges">
         <a href="https://www.linkedin.com/in/spyros-rokopanos"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" height="20"></a>
       </p>
     </header>
 
-    <h2>🚀 About me</h2>
-    <ul>
-      <li>🔭 Currently working as a <strong>Software Engineer</strong> at <a href="https://www.netcompany.com">Netcompany</a></li>
-      <li>☕ Building enterprise applications, mainly with <strong>Java</strong>, across backend and frontend</li>
-      <li>🤖 These days I do most of my development with <strong>Claude Code</strong></li>
-      <li>🏃 Off the keyboard, I'm an <strong>ultra runner</strong> with a love for long distances</li>
+    <h2>About me</h2>
+    <ul class="about">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12.5h18M12 11v3"/></svg><span>Currently working as a <strong>Software Engineer</strong> at <a href="https://www.netcompany.com">Netcompany</a></span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 11h1.5a2.5 2.5 0 0 1 0 5H17M8 3c-1 1.5 1 2.5 0 4M12 3c-1 1.5 1 2.5 0 4"/></svg><span>Building enterprise applications, mainly with <strong>Java</strong>, across backend and frontend</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9l3 3-3 3M13 15h4"/></svg><span>These days I do most of my development with <strong>Claude Code</strong></span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20l7-12 4 7 3-4 6 9zM6.8 11.8l2.2 1.7 2-1.8"/><circle cx="18" cy="5" r="2"/></svg><span>Off the keyboard, I'm an <strong>ultra runner</strong> with a love for long distances</span></li>
     </ul>
 
-    <h2>🛠️ Tech Stack</h2>
+    <h2>Tech Stack</h2>
     <h3>Backend</h3>
     <p class="badges">
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" height="20">
