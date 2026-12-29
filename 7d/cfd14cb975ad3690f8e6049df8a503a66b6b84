@@ -1,0 +1,28 @@
+index.html
+  s_61ba95ddabc25a::t_c341aaf3619112 15,21,23,29-30
+  s_c89b98d4e49ba6::t_33b724bea99e27 6,8,11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7dcfd14cb975ad3690f8e6049df8a503a66b6b84",
+  "prompts": {},
+  "sessions": {
+    "s_61ba95ddabc25a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6c438afb-9a42-4af3-ad87-9980e24c156a",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "srokopanos <spyridon.rokopanos@netcompany-intrasoft.com>"
+    },
+    "s_c89b98d4e49ba6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "50bc7df8-39d5-4fdf-a749-3ffda0470d92",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "srokopanos <spyridon.rokopanos@netcompany-intrasoft.com>"
+    }
+  }
+}
