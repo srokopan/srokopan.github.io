@@ -1,88 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spyros Rokopanos | Software Engineer</title>
-<meta name="description" content="Spyros Rokopanos, Software Engineer at Netcompany.">
-<meta name="theme-color" content="#0b0a1a">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><linearGradient id='g' x2='1' y2='1'><stop stop-color='%23ffc145'/><stop offset='.5' stop-color='%23ff4f8b'/><stop offset='1' stop-color='%2329d3e8'/></linearGradient><circle cx='16' cy='16' r='11' fill='none' stroke='url(%23g)' stroke-width='6'/></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500&display=swap" rel="stylesheet">
-<style>
-  * { box-sizing: border-box; margin: 0; }
-  html { background: #0b0a1a; color-scheme: dark; }
-  body {
-    min-height: 100vh; min-height: 100svh;
-    display: grid; place-items: center; text-align: center;
-    color: #fff; font: 300 clamp(.95rem, 2.7vmin, 1.4rem)/1.4 Outfit, system-ui, sans-serif;
-  }
-  canvas { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; }
-  h1 { font-size: clamp(2.2rem, 10.5vmin, 6.5rem); font-weight: 500; line-height: 1; letter-spacing: -.03em; }
-  p { margin: 1.1em 0 .9em; color: #c9c6e0; }
-  a {
-    display: inline-flex; align-items: center; gap: .5em; padding: .35em .2em;
-    color: #fff; text-decoration: none;
-    background: linear-gradient(90deg, #ffc145, #ff4f8b, #29d3e8) 0 100% / 100% 2px no-repeat;
-    transition: background-size .3s;
-  }
-  a:hover { background-size: 45% 2px; }
-  a:focus-visible { outline: 2px solid #ffc145; outline-offset: 5px; border-radius: 3px; }
-  svg { width: 1.15em; height: 1.15em; fill: currentColor; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0a1a">
+  <meta name="description" content="Spyros Rokopanos, Software Engineer at Netcompany.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><linearGradient id='g' x2='1' y2='1'><stop stop-color='%23ffc145'/><stop offset='.5' stop-color='%23ff4f8b'/><stop offset='1' stop-color='%2329d3e8'/></linearGradient><circle cx='16' cy='16' r='11' fill='none' stroke='url(%23g)' stroke-width='6'/></svg>">
+  <title>Spyros Rokopanos, Software Engineer</title>
+  <style>
+    body { margin: 0; background: #0b0a1a; color: #e6e4f2; font: 17px/1.6 system-ui, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; }
+    .banner { display: block; width: 100%; height: auto; }
+    header { text-align: center; }
+    h1 { font-size: 1.5rem; margin: 16px 0 4px; }
+    h2 { margin-top: 40px; border-bottom: 1px solid #2c2a45; padding-bottom: 8px; }
+    h3 { font-size: 1rem; margin: 24px 0 8px; }
+    a { color: #9db4ff; }
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+    header .badges { justify-content: center; margin-top: 12px; }
+  </style>
 </head>
 <body>
-<main>
-  <h1>Spyros<br>Rokopanos</h1>
-  <p>Software Engineer at Netcompany</p>
-  <a href="https://github.com/srokopan">
-    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-    srokopan
-  </a>
-</main>
-<canvas aria-hidden="true"></canvas>
-<script>
-  // A ring of fine coloured threads, slowly twisting around the name.
-  const canvas = document.querySelector('canvas'), ctx = canvas.getContext('2d');
-  const still = matchMedia('(prefers-reduced-motion: reduce)');
-  const colors = ['#ffc145', '#ff7a3d', '#ff4f8b', '#b65cff', '#4d7dff', '#29d3e8', '#3ff0a8', '#ffc145'];
-  const threads = 44, steps = 200, TAU = Math.PI * 2;
-  let w, h, frame;
+  <main>
+    <header>
+      <img class="banner" src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=180&amp;section=header&amp;text=Spyros%20Rokopanos&amp;fontSize=42&amp;fontAlignY=35" alt="Spyros Rokopanos">
+      <h1>Hi there 👋 I'm Spyros</h1>
+      <div><strong>Software Engineer</strong> · 📍 Athens, Greece</div>
+      <p class="badges">
+        <a href="https://www.linkedin.com/in/spyros-rokopanos"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" height="20"></a>
+      </p>
+    </header>
 
-  function draw(ms) {
-    const t = ms / 4000, R = Math.min(w, h) * .405;
-    ctx.clearRect(0, 0, w, h);
-    ctx.globalCompositeOperation = 'lighter';
-    const paint = ctx.createConicGradient(t * .5, w / 2, h / 2);
-    colors.forEach((c, i) => paint.addColorStop(i / (colors.length - 1), c));
-    ctx.strokeStyle = paint;
-    for (let i = 0; i < threads; i++) {
-      const d = i / (threads - 1);
-      ctx.globalAlpha = .22 + .5 * Math.sin(d * Math.PI);
-      ctx.beginPath();
-      for (let s = 0; s < steps; s++) {
-        const a = s / steps * TAU;
-        const r = R * (1 + .07 * Math.sin(a * 3 + t + d * 2.6) + .045 * Math.sin(a * 5 - t * 1.4 + d * 4)
-                         + .05 * (d - .5) * Math.sin(a * 2 - t));
-        ctx.lineTo(w / 2 + r * Math.cos(a), h / 2 + r * Math.sin(a));
-      }
-      ctx.closePath();
-      ctx.stroke();
-    }
-    if (!still.matches) frame = requestAnimationFrame(draw);
-  }
-  function start() {
-    cancelAnimationFrame(frame);
-    const r = Math.min(devicePixelRatio || 1, 2);
-    w = canvas.clientWidth; h = canvas.clientHeight;
-    canvas.width = w * r; canvas.height = h * r;
-    ctx.setTransform(r, 0, 0, r, 0, 0);
-    draw(performance.now());
-  }
-  addEventListener('resize', start);
-  still.addEventListener('change', start);
-  start();
-</script>
+    <h2>🚀 About me</h2>
+    <ul>
+      <li>🔭 Currently working as a <strong>Software Engineer</strong> at <a href="https://www.netcompany.com">Netcompany</a></li>
+      <li>☕ Building enterprise applications, mainly with <strong>Java</strong>, across backend and frontend</li>
+      <li>🤖 These days I do most of my development with <strong>Claude Code</strong></li>
+      <li>🏃 Off the keyboard, I'm an <strong>ultra runner</strong> with a love for long distances</li>
+    </ul>
+
+    <h2>🛠️ Tech Stack</h2>
+    <h3>Backend</h3>
+    <p class="badges">
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" height="20">
+      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot" height="20">
+      <img src="https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&amp;logo=quarkus&amp;logoColor=white" alt="Quarkus" height="20">
+      <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&amp;logo=hibernate&amp;logoColor=white" alt="Hibernate" height="20">
+      <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&amp;logo=apachemaven&amp;logoColor=white" alt="Maven" height="20">
+    </p>
+    <h3>Frontend</h3>
+    <p class="badges">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" height="20">
+      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&amp;logo=angular&amp;logoColor=white" alt="Angular" height="20">
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" height="20">
+    </p>
+    <h3>Data &amp; DevOps</h3>
+    <p class="badges">
+      <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square" alt="Oracle" height="20">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" height="20">
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" height="20">
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" height="20">
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" height="20">
+      <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&amp;logo=gitlab&amp;logoColor=white" alt="GitLab" height="20">
+    </p>
+    <h3>AI-assisted development</h3>
+    <p class="badges">
+      <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&amp;logo=claude&amp;logoColor=white" alt="Claude Code" height="20">
+      <img src="https://img.shields.io/badge/OpenCode-211E1E?style=flat-square&amp;logo=opencode&amp;logoColor=white" alt="OpenCode" height="20">
+      <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square&amp;logo=deepseek&amp;logoColor=white" alt="DeepSeek" height="20">
+      <img src="https://img.shields.io/badge/Qwen-615CED?style=flat-square&amp;logo=qwen&amp;logoColor=white" alt="Qwen" height="20">
+    </p>
+  </main>
 </body>
 </html>
